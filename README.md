@@ -152,9 +152,6 @@ Evaluation used **5-fold cross-validation** (24 training / 6 test images per fol
 - Automate threshold and parameter selection.
 - Run the pipeline on mobile devices.
 
-## Author
-
-**Nemanja Vasić** – Telecommunications and IT, School of Electrical Engineering, University of Belgrade
 
 ## References
 
